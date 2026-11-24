@@ -4,67 +4,95 @@
 Jordi Vives
 
 ## Descripció
-Aplicació feta amb Angular destinada a gestionar una biblioteca virtual. Actualment permet consultar una llista de llibres, filtrar-los per categoria i títol i visualitzar la informació detallada del llibre seleccionat.
+Aplicació desenvolupada amb Angular per gestionar una biblioteca virtual. Permet consultar llibres, filtrar-los per títol i categoria, visualitzar-ne els detalls i afegir nous llibres.
 
-L'aplicació també incorpora validacions als formularis, millores d'accessibilitat i un disseny adaptable a diferents mides de pantalla.
+En aquesta EAC3 s'ha incorporat una API REST local amb JSON Server, serveis HTTP, formularis reactius i operadors RxJS.
 
 ## Versions utilitzades
-
-- Node.js: v24.21.0
+- Node.js: 24.21.0
 - npm: 11.19.0
 - Angular CLI: 22.1.8
 - Angular: 22.1.8
-- Git: 2.47.0.windows.2
+- Git: 2.47.0
 
-## Com crear i executar el projecte
+## Instal·lació i execució
 
-Per crear el projecte s'ha utilitzat:
-ng new ioc-angular-bookshelfapp-jordi-vives --routing --style=scss --ssr=false --standalone=true --file-name-style-guide=2016 --skip-git=true --package-manager=npm
+Instal·lar les dependències:
 
-
-Per instal·lar les dependències:
 npm install
 
-Per executar l'aplicació:
+Iniciar l'API REST:
+
+npm run api
+
+L'API estarà disponible a `http://localhost:3000/books`.
+
+En un altre terminal, iniciar Angular:
+
 ng serve
 
-## Components creats
+Obrir http://localhost:4200.
 
-- App: Component principal de l'aplicació. Conté les dades dels llibres i mostra el component de la biblioteca.
-- BookList: Mostra la llista de llibres, aplica els filtres i gestiona la selecció i visualització dels detalls.
-- BookCard: Mostra la informació resumida de cada llibre i permet seleccionar-lo.
-- BookBadge: Mostra la categoria del llibre mitjançant una etiqueta.
-- BookFilterBar: Conté el formulari per filtrar els llibres per categoria i títol, amb les validacions corresponents.
+## Components principals
+- **App:** component principal, gestiona els llibres, les cerques i els estats de càrrega i error.
+- **BookList:** mostra els llibres i els resultats dels filtres.
+- **BookCard:** mostra la informació resumida de cada llibre.
+- **BookBadge:** identifica la categoria del llibre.
+- **BookFilterBar:** permet cercar llibres per títol i categoria.
+- **BookForm:** formulari reactiu per afegir llibres.
 
-Els components es comuniquen mitjançant @Input, @Output i EventEmitter.
+Els components es comuniquen amb @Input, @Output i esdeveniments.
 
-## Funcionalitats implementades
+## API REST i serveis
+S'utilitza JSON Server com a API REST local, amb les dades emmagatzemades a db.json.
 
-- Visualització d'una llista de llibres de prova.
-- Filtratge per categoria i títol.
-- Validació dels camps del formulari.
-- Possibilitat de netejar els filtres.
-- Comptador de llibres trobats.
-- Missatge quan no hi ha resultats.
-- Visualització dels detalls del llibre seleccionat.
-- Format de la data de publicació mitjançant DatePipe.
-- Navegació amb teclat i millores d'accessibilitat.
-- Disseny responsive per a ordinadors i dispositius mòbils.
+El servei BookService utilitza HttpClient per fer peticions:
+- GET /books: consultar i filtrar llibres.
+- POST /books: afegir un llibre nou.
 
-## Estat de l'EAC1
+S'han separat el model de l'API (BookApi) i el model intern (Book) mitjançant la funció adaptBook().
 
-Projecte base configurat i personalitzat tal com indica l'enunciat. S'ha creat el model de dades dels llibres i s'han preparat les dades de prova.
+## RxJS i gestió d'errors
+S'han utilitzat els operadors següents:
+- map: transformar les dades de l'API.
+- switchMap: gestionar les cerques HTTP.
+- debounceTime: retardar el processament de les cerques.
+- distinctUntilChanged: evitar cerques consecutives iguals.
+- catchError: gestionar errors HTTP.
 
-## Estat de l'EAC2
+L'aplicació mostra missatges de càrrega i error, i incorpora una opció per tornar a carregar els llibres.
 
-S'han creat els components necessaris per mostrar i filtrar els llibres, utilitzant la comunicació entre components d'Angular.
+## Formularis i validacions
+El formulari per afegir llibres utilitza Reactive Forms.
 
-També s'han incorporat els formularis amb validacions, les estructures @for, @if i @else, el panell de detall i les millores d'accessibilitat i disseny responsive.
+Inclou validacions síncrones per comprovar els camps obligatoris, la longitud mínima del títol i el nombre de pàgines.
+
+També s'ha implementat un validador asíncron que consulta l'API per comprovar si ja existeix un llibre amb el mateix títol.
+
+## Historial de cerques
+Les últimes cinc cerques es guarden a localStorage, evitant duplicats.
+
+S'utilitzen try/catch per gestionar possibles errors de lectura i escriptura. L'historial es conserva quan es refresca la pàgina.
+
+## Proves
+
+Per comprovar la compilació del projecte:
+
+npm run build
+
+Per executar les proves unitàries:
+
+npm test
+
+Cal comprovar el resultat de les proves abans de donar-les per superades.
+
+## Estat del projecte
+- EAC1: configuració inicial i model de llibres.
+- EAC2: components, filtres, comunicació i accessibilitat.
+- EAC3: API REST, serveis HTTP, RxJS, formularis reactius, validació asíncrona i persistència local.
 
 ## Branca de treball
+ra3-serveis
 
-ra2-components
-
-## Enllaç del repositori
-
+## Repositori
 https://github.com/JordiVives/ioc-angular-bookshelfapp-jordi-vives

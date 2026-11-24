@@ -7,12 +7,15 @@ describe('BookList', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [BookList],
+      imports: [BookList]
     }).compileComponents();
 
     fixture = TestBed.createComponent(BookList);
     component = fixture.componentInstance;
-    await fixture.whenStable();
+
+    fixture.componentRef.setInput('books', []);
+
+    fixture.detectChanges();
   });
 
   it('should create', () => {

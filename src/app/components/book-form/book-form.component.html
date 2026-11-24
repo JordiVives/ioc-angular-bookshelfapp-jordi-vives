@@ -1,0 +1,76 @@
+<form [formGroup]="bookForm" (ngSubmit)="onSubmit()" >
+    <label for="title">Títol:</label>
+    <input id="title" type="text" formControlName="title">
+
+    @if (bookForm.controls.title.pending) {
+        <small>Comprovant disponibilitat del títol...</small>
+    }
+
+    @if (bookForm.controls.title.touched || bookForm.controls.title.dirty) {
+
+        @if (bookForm.controls.title.hasError('required')) {
+            <small>El títol és obligatori.</small>
+        }
+
+        @if (bookForm.controls.title.hasError('minlength')) {
+            <small>El títol ha de tenir almenys 3 caràcters.</small>
+        }
+
+        @if (bookForm.controls.title.hasError('duplicateTitle')) {
+            <small>Aquest llibre ja existeix.</small>
+        }
+
+        @if (bookForm.controls.title.hasError('validationError')) {
+            <small>No s'ha pogut validar el títol.</small>
+        }
+    }
+    <label for="description">Descripció:</label>
+    <textarea id="description" formControlName="description"></textarea>
+    @if(bookForm.controls.title.invalid && bookForm.controls.title.touched){
+        <small>La descripció és obligatòria.</small>
+    }
+
+    <label for="author">Autor:</label>
+    <input id="author" type="text" formControlName="author">
+    @if(bookForm.controls.author.invalid && bookForm.controls.author.touched){
+        <small>L'autor és obligatori.</small>
+    }
+
+    <label for="category">Categoria:</label>
+    <select id="category" formControlName="category">
+        <option value="">Selecciona una categoria</option>
+        @for (category of categories; track category) {
+            <option [value]="category">{{ category }}</option>
+        }
+    </select>
+    @if(bookForm.controls.category.invalid && bookForm.controls.category.touched){
+        <small>La categoria és obligatòria.</small>
+    }
+
+    <label for="publishedDate">Data de publicació:</label>
+    <input id="publishedDate" type="date" formControlName="publishedDate">
+    @if(bookForm.controls.publishedDate.invalid && bookForm.controls.publishedDate.touched){
+        <small>La data de publicació és obligatòria.</small>
+    }
+
+    <label for="numberOfPages">Nombre de pàgines:</label>
+    <input id="numberOfPages" type="number" formControlName="numberOfPages">
+    @if(bookForm.controls.numberOfPages.invalid && bookForm.controls.numberOfPages.touched){
+        <small>El nombre de pàgines és obligatori.</small>
+    }
+
+    <label for="isRead">L'has llegit?</label>
+    <select id="isRead" formControlName="isRead">
+        <option [ngValue]="null">Selecciona una opció</option>
+        <option [ngValue]="true">Sí</option>
+        <option [ngValue]="false">No</option>
+    </select>
+    @if(bookForm.controls.isRead.invalid && bookForm.controls.isRead.touched){
+        <small>Has de seleccionar una opció.</small>
+    }
+
+    <button type="submit" [disabled]="!bookForm.valid">
+        Afegir llibre
+    </button>
+
+</form>

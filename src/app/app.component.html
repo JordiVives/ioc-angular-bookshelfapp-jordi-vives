@@ -1,3 +1,4 @@
+
 <a href="#personal-library">Saltar a la Biblioteca Personal</a>
 
 <main >
@@ -15,6 +16,45 @@
         </ul>
     </section>
     <aside id="personal-library" tabindex="-1">
-      <app-book-list [books]="books"></app-book-list>
+
+        @if (error()) {
+            <p>{{ error() }}</p>
+            <button type="button" (click)="loadBooks()">Reintentar</button>
+        }
+
+        <button type="button" (click)="toggleBookForm()">
+            {{ showBookForm() ? 'Tancar formulari' : 'Afegir llibre' }}
+        </button>
+
+        @if (showBookForm()) {
+            <app-book-form
+                (bookCreated)="addBook($event)">
+            </app-book-form>
+        }
+
+        @if (loading()) {
+            <p>Carregant llibres...</p>
+        } @else {
+            @if (searchHistory().length > 0) {
+                <section>
+                    <h3>Historial de cerques</h3>
+
+                    <ul>
+                    @for (search of searchHistory(); track $index) {
+                        <li>
+                        {{ search.searchTitle || 'Tots els títols' }}
+                        -
+                        {{ search.selectedCategory || 'Totes les categories' }}
+                        </li>
+                    }
+                    </ul>
+                </section>
+                }
+            <app-book-list
+                [books]="books()"
+                (searchRequested)="searchBooks($event)">
+            </app-book-list>
+        }
+
     </aside>
 </main>

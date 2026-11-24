@@ -1,4 +1,4 @@
-import { Component, Input} from '@angular/core';
+import { Component, Input, Output, EventEmitter} from '@angular/core';
 import { Book } from '../../models/book';
 import { BookCard } from '../book-card/book-card.component';
 import { BookFilterBar } from '../book-filter-bar/book-filter-bar.component';
@@ -12,6 +12,8 @@ import { DatePipe } from '@angular/common';
 })
 export class BookList {
   @Input({required: true}) books!: Book[];
+
+  @Output() searchRequested = new EventEmitter<{selectedCategory: string, searchTitle: string}>();
 
   onBookSelected(book: Book) {
     console.log('Llibre seleccionat:', book);
@@ -43,6 +45,8 @@ export class BookList {
   applyFilters(filters: { selectedCategory: string; searchTitle: string }) {
     this.selectedCategory = filters.selectedCategory;
     this.titleToSearch = filters.searchTitle;
+
+    this.searchRequested.emit(filters);
   }
 
   foundBooksCount(): number {
