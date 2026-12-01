@@ -99,6 +99,16 @@
       "publishedDate": "2006-09-26",
       "numberOfPages": 287,
       "isRead": false
+    },
+    {
+      "title": "El Guardian Invisible",
+      "description": "Primer llibre de la trilogia del Baztan.",
+      "author": "Dolores Redondo",
+      "category": "Misteri",
+      "publishedDate": "2013-01-14",
+      "numberOfPages": 432,
+      "isRead": true,
+      "id": "MCxaj0RfqXA"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
