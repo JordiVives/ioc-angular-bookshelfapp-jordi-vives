@@ -1,0 +1,24 @@
+<button type="button" (click)="changeTab('description')">Descripció</button>
+<button type="button" (click)="changeTab('info')">Informació</button>
+
+@if(book(); as selectedBook) {
+    @if(selectedTab() === 'description'){
+        <h2>Descripció del llibre</h2>
+        <p><strong>Títol:</strong> {{selectedBook.title}}</p>
+        <p><strong>Descripció:</strong> {{selectedBook.description}}</p>
+
+    }
+    @else {
+        <h2>Informació del llibre</h2>
+        <p><strong>Títol:</strong> {{selectedBook.title}}</p>
+        <p><strong>Autor:</strong> {{selectedBook.author}}</p>
+        <p><strong>Categoria:</strong> {{selectedBook.category}}</p>
+        <p><strong>Any de publicació:</strong> {{selectedBook.publishedDate | date:'yyyy'}}</p>
+        <p><strong>Número de pàgines:</strong> {{selectedBook.numberOfPages}}</p>
+        <p><strong>Llegit? </strong> {{selectedBook.isRead}}</p>
+
+    }
+}
+@else {
+    <p>LLibre no disponible</p>
+}

@@ -1,5 +1,5 @@
 
-<a href="#personal-library">Saltar a la Biblioteca Personal</a>
+<a href="#personal-library">Saltar al Catàleg de Llibres</a>
 
 <main >
     <h1>{{ appName }}</h1>
@@ -15,46 +15,14 @@
             <li>Filtrar llibres per títol, autor o altres criteris.</li>
         </ul>
     </section>
-    <aside id="personal-library" tabindex="-1">
-
-        @if (error()) {
-            <p>{{ error() }}</p>
-            <button type="button" (click)="loadBooks()">Reintentar</button>
-        }
-
-        <button type="button" (click)="toggleBookForm()">
-            {{ showBookForm() ? 'Tancar formulari' : 'Afegir llibre' }}
-        </button>
-
-        @if (showBookForm()) {
-            <app-book-form
-                (bookCreated)="addBook($event)">
-            </app-book-form>
-        }
-
-        @if (loading()) {
-            <p>Carregant llibres...</p>
-        } @else {
-            @if (searchHistory().length > 0) {
-                <section>
-                    <h3>Historial de cerques</h3>
-
-                    <ul>
-                    @for (search of searchHistory(); track $index) {
-                        <li>
-                        {{ search.searchTitle || 'Tots els títols' }}
-                        -
-                        {{ search.selectedCategory || 'Totes les categories' }}
-                        </li>
-                    }
-                    </ul>
-                </section>
-                }
-            <app-book-list
-                [books]="books()"
-                (searchRequested)="searchBooks($event)">
-            </app-book-list>
-        }
-
-    </aside>
+    <section>
+        <nav>
+            <a routerLink="/books" routerLinkActive="active">Catáleg </a>
+            <a routerLink="/library" routerLinkActive="active">Biblioteca Personal </a>
+            <a routerLink="/statistics" routerLinkActive="active">Estadístiques </a>
+            <a routerLink="/login" routerLinkActive="active">Iniciar Sessió </a>
+        </nav>
+        <p>Ubicació actual: {{breadCrumb()}}</p>
+        <router-outlet></router-outlet>
+    </section>
 </main>

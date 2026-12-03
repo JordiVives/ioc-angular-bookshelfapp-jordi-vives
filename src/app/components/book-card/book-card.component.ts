@@ -1,4 +1,4 @@
-import { Component, EventEmitter, Input, Output } from '@angular/core';
+import { Component, EventEmitter, Input, Output, ChangeDetectionStrategy} from '@angular/core';
 import { Book } from '../../models/book';
 import { BookBadge } from '../book-badge/book-badge.component';
 
@@ -7,6 +7,7 @@ import { BookBadge } from '../book-badge/book-badge.component';
   selector: 'app-book-card',
   styleUrl: './book-card.component.scss',
   templateUrl: './book-card.component.html',
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class BookCard {
   @Input({required: true}) book!: Book;

@@ -1,4 +1,4 @@
-import { Component, EventEmitter, Output } from '@angular/core';
+import { Component, EventEmitter, Input, Output } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 
 @Component({
@@ -9,8 +9,8 @@ import { FormsModule } from '@angular/forms';
 })
 export class BookFilterBar {
 
-  selectedCategory: string = '';
-  searchTitle: string = '';
+  @Input() selectedCategory: string = '';
+  @Input() searchTitle: string = '';
 
 
   @Output() filtersApplied: EventEmitter<{selectedCategory: string; searchTitle: string }> = new EventEmitter<{selectedCategory: string; searchTitle: string }>();

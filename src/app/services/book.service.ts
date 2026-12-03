@@ -36,6 +36,10 @@ export class BookService {
             book.title.trim().toLowerCase() === title.trim().toLowerCase()))
         );
     }
+
+    getBookById(id: string){
+        return this.http.get<BookApi>(API_BASE_URL+'/books/'+id).pipe(map(adaptBook));
+    }
 }
 
 

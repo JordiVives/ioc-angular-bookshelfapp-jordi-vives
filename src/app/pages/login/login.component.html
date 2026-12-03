@@ -1,0 +1,14 @@
+<section>
+    <form (ngSubmit)="login(username, password)">
+    <label for="username">Usuari:</label>
+    <input type="text" id="username" name="username" [(ngModel)]="username">
+    <label for="password">Contrasenya:</label>
+    <input type="password" id="password" name="password" [(ngModel)]="password" autocomplete="current-password">
+    <button type="submit">Login</button>
+    @if(error){
+        <p>{{error}}</p>
+    } @else {
+    }
+    </form>
+</section>
+

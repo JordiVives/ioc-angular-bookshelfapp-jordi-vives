@@ -1,0 +1,9 @@
+<section>
+    <h2>Biblioteca personal</h2>
+
+    @for(book of books(); track book.id){
+        <app-book-card [book]="book"></app-book-card>
+    } @empty {
+        <p>Encara no has llegit cap llibre.</p>
+    }
+</section>

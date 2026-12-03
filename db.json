@@ -109,7 +109,398 @@
       "numberOfPages": 432,
       "isRead": true,
       "id": "MCxaj0RfqXA"
-    }
+    },
+    {
+  "id": "12",
+  "title": "El Silmaríl·lion",
+  "description": "Història de la creació i les primeres edats de la Terra Mitjana.",
+  "author": "J. R. R. Tolkien",
+  "category": "Fantasia",
+  "publishedDate": "1977-01-01",
+  "numberOfPages": 365,
+  "isRead": true
+},
+{
+  "id": "13",
+  "title": "El nom del vent",
+  "description": "Kvothe relata la seva vida i el seu aprenentatge de la màgia.",
+  "author": "Patrick Rothfuss",
+  "category": "Fantasia",
+  "publishedDate": "2007-01-01",
+  "numberOfPages": 872,
+  "isRead": true
+},
+{
+  "id": "14",
+  "title": "El temor d'un home savi",
+  "description": "Kvothe continua el seu viatge a la recerca de coneixement i aventures.",
+  "author": "Patrick Rothfuss",
+  "category": "Fantasia",
+  "publishedDate": "2011-01-01",
+  "numberOfPages": 1200,
+  "isRead": false
+},
+{
+  "id": "15",
+  "title": "L'últim desig",
+  "description": "Geralt de Rivia recorre el món combatent monstres.",
+  "author": "Andrzej Sapkowski",
+  "category": "Fantasia",
+  "publishedDate": "1993-01-01",
+  "numberOfPages": 288,
+  "isRead": true
+},
+{
+  "id": "16",
+  "title": "El camí dels reis",
+  "description": "Diversos personatges lluiten per sobreviure en un món marcat per la guerra.",
+  "author": "Brandon Sanderson",
+  "category": "Fantasia",
+  "publishedDate": "2010-01-01",
+  "numberOfPages": 1200,
+  "isRead": false
+},
+{
+  "id": "17",
+  "title": "L'imperi final",
+  "description": "Un grup de rebels intenta derrotar un emperador immortal.",
+  "author": "Brandon Sanderson",
+  "category": "Fantasia",
+  "publishedDate": "2006-01-01",
+  "numberOfPages": 672,
+  "isRead": false
+},
+{
+  "id": "18",
+  "title": "Joc de trons",
+  "description": "Diverses famílies nobles lluiten pel control del Tron de Ferro.",
+  "author": "George R. R. Martin",
+  "category": "Fantasia",
+  "publishedDate": "1996-01-01",
+  "numberOfPages": 800,
+  "isRead": true
+},
+{
+  "id": "19",
+  "title": "Les dues torres",
+  "description": "La comunitat de l'anell es divideix mentre continua la lluita contra Sauron.",
+  "author": "J. R. R. Tolkien",
+  "category": "Fantasia",
+  "publishedDate": "1954-01-01",
+  "numberOfPages": 352,
+  "isRead": true
+},
+{
+  "id": "20",
+  "title": "Un món sense fi",
+  "description": "Els habitants de Kingsbridge afronten els conflictes i les epidèmies medievals.",
+  "author": "Ken Follett",
+  "category": "Novel·la històrica",
+  "publishedDate": "2007-01-01",
+  "numberOfPages": 1184,
+  "isRead": false
+},
+{
+  "id": "21",
+  "title": "L'església del mar",
+  "description": "La vida d'Arnau Estanyol a la Barcelona del segle XIV.",
+  "author": "Ildefonso Falcones",
+  "category": "Novel·la històrica",
+  "publishedDate": "2006-01-01",
+  "numberOfPages": 672,
+  "isRead": true
+},
+{
+  "id": "22",
+  "title": "El retorn del rei",
+  "description": "La batalla final pel futur de la Terra Mitjana.",
+  "author": "J. R. R. Tolkien",
+  "category": "Fantasia",
+  "publishedDate": "1955-01-01",
+  "numberOfPages": 416,
+  "isRead": true
+},
+{
+  "id": "23",
+  "title": "Africanus",
+  "description": "La vida d'Escipió l'Africà durant les guerres entre Roma i Cartago.",
+  "author": "Santiago Posteguillo",
+  "category": "Novel·la històrica",
+  "publishedDate": "2006-01-01",
+  "numberOfPages": 720,
+  "isRead": false
+},
+{
+  "id": "24",
+  "title": "El metge",
+  "description": "Un jove anglès viatja a Pèrsia per aprendre medicina.",
+  "author": "Noah Gordon",
+  "category": "Novel·la històrica",
+  "publishedDate": "1986-01-01",
+  "numberOfPages": 800,
+  "isRead": false
+},
+{
+  "id": "25",
+  "title": "El darrer regne",
+  "description": "Un guerrer saxó creix entre danesos durant les invasions vikingues.",
+  "author": "Bernard Cornwell",
+  "category": "Novel·la històrica",
+  "publishedDate": "2004-01-01",
+  "numberOfPages": 400,
+  "isRead": true
+},
+{
+  "id": "26",
+  "title": "Fundació",
+  "description": "Un matemàtic intenta preservar el coneixement davant la caiguda de l'Imperi Galàctic.",
+  "author": "Isaac Asimov",
+  "category": "Ciència-ficció",
+  "publishedDate": "1951-01-01",
+  "numberOfPages": 256,
+  "isRead": true
+},
+{
+  "id": "27",
+  "title": "Jo, robot",
+  "description": "Recull d'històries sobre robots i les seves relacions amb els humans.",
+  "author": "Isaac Asimov",
+  "category": "Ciència-ficció",
+  "publishedDate": "1950-01-01",
+  "numberOfPages": 224,
+  "isRead": false
+},
+{
+  "id": "28",
+  "title": "Solaris",
+  "description": "Uns científics investiguen un planeta cobert per un oceà misteriós.",
+  "author": "Stanisław Lem",
+  "category": "Ciència-ficció",
+  "publishedDate": "1961-01-01",
+  "numberOfPages": 256,
+  "isRead": false
+},
+{
+  "id": "29",
+  "title": "Neuromàntic",
+  "description": "Un pirata informàtic participa en una operació relacionada amb intel·ligències artificials.",
+  "author": "William Gibson",
+  "category": "Ciència-ficció",
+  "publishedDate": "1984-01-01",
+  "numberOfPages": 320,
+  "isRead": false
+},
+{
+  "id": "30",
+  "title": "El problema dels tres cossos",
+  "description": "La humanitat descobreix l'existència d'una civilització extraterrestre.",
+  "author": "Liu Cixin",
+  "category": "Ciència-ficció",
+  "publishedDate": "2008-01-01",
+  "numberOfPages": 416,
+  "isRead": true
+},
+{
+  "id": "31",
+  "title": "Hyperion",
+  "description": "Set pelegrins viatgen a un planeta ple de misteris.",
+  "author": "Dan Simmons",
+  "category": "Ciència-ficció",
+  "publishedDate": "1989-01-01",
+  "numberOfPages": 496,
+  "isRead": false
+},
+{
+  "id": "32",
+  "title": "El marcià",
+  "description": "Un astronauta intenta sobreviure després de quedar abandonat a Mart.",
+  "author": "Andy Weir",
+  "category": "Ciència-ficció",
+  "publishedDate": "2011-01-01",
+  "numberOfPages": 384,
+  "isRead": true
+},
+{
+  "id": "33",
+  "title": "La crida de Cthulhu",
+  "description": "Una investigació revela l'existència d'una antiga criatura còsmica.",
+  "author": "H. P. Lovecraft",
+  "category": "Terror",
+  "publishedDate": "1928-01-01",
+  "numberOfPages": 96,
+  "isRead": true
+},
+{
+  "id": "34",
+  "title": "It",
+  "description": "Un grup d'amics s'enfronta a una criatura que adopta la forma d'un pallasso.",
+  "author": "Stephen King",
+  "category": "Terror",
+  "publishedDate": "1986-01-01",
+  "numberOfPages": 1138,
+  "isRead": false
+},
+{
+  "id": "35",
+  "title": "La resplendor",
+  "description": "Una família passa l'hivern en un hotel amb una presència sobrenatural.",
+  "author": "Stephen King",
+  "category": "Terror",
+  "publishedDate": "1977-01-01",
+  "numberOfPages": 656,
+  "isRead": true
+},
+{
+  "id": "36",
+  "title": "Cementiri d'animals",
+  "description": "Una família descobreix un cementiri amb propietats sobrenaturals.",
+  "author": "Stephen King",
+  "category": "Terror",
+  "publishedDate": "1983-01-01",
+  "numberOfPages": 480,
+  "isRead": false
+},
+{
+  "id": "37",
+  "title": "A les muntanyes de la bogeria",
+  "description": "Una expedició antàrtica descobreix les restes d'una civilització antiga.",
+  "author": "H. P. Lovecraft",
+  "category": "Terror",
+  "publishedDate": "1936-01-01",
+  "numberOfPages": 160,
+  "isRead": true
+},
+{
+  "id": "38",
+  "title": "L'exorcista",
+  "description": "Una nena presenta comportaments que podrien tenir un origen demoníac.",
+  "author": "William Peter Blatty",
+  "category": "Terror",
+  "publishedDate": "1971-01-01",
+  "numberOfPages": 400,
+  "isRead": false
+},
+{
+  "id": "39",
+  "title": "El ritual",
+  "description": "Quatre amics es perden en un bosc escandinau habitat per una presència misteriosa.",
+  "author": "Adam Nevill",
+  "category": "Terror",
+  "publishedDate": "2011-01-01",
+  "numberOfPages": 432,
+  "isRead": true
+},
+{
+  "id": "40",
+  "title": "I no en quedà cap",
+  "description": "Deu persones són convidades a una illa on comencen a produir-se assassinats.",
+  "author": "Agatha Christie",
+  "category": "Misteri",
+  "publishedDate": "1939-01-01",
+  "numberOfPages": 256,
+  "isRead": true
+},
+{
+  "id": "41",
+  "title": "La mort al Nil",
+  "description": "Hèrcules Poirot investiga un assassinat durant un creuer pel Nil.",
+  "author": "Agatha Christie",
+  "category": "Misteri",
+  "publishedDate": "1937-01-01",
+  "numberOfPages": 320,
+  "isRead": false
+},
+{
+  "id": "42",
+  "title": "El gos dels Baskerville",
+  "description": "Sherlock Holmes investiga una misteriosa maledicció familiar.",
+  "author": "Arthur Conan Doyle",
+  "category": "Misteri",
+  "publishedDate": "1902-01-01",
+  "numberOfPages": 256,
+  "isRead": true
+},
+{
+  "id": "43",
+  "title": "L'ombra del vent",
+  "description": "Un jove descobreix un llibre que amaga una història misteriosa a Barcelona.",
+  "author": "Carlos Ruiz Zafón",
+  "category": "Misteri",
+  "publishedDate": "2001-01-01",
+  "numberOfPages": 576,
+  "isRead": false
+},
+{
+  "id": "44",
+  "title": "El codi Da Vinci",
+  "description": "Un professor investiga uns símbols relacionats amb un assassinat al Louvre.",
+  "author": "Dan Brown",
+  "category": "Misteri",
+  "publishedDate": "2003-01-01",
+  "numberOfPages": 560,
+  "isRead": true
+},
+{
+  "id": "45",
+  "title": "La noia del tren",
+  "description": "Una dona es veu involucrada en la desaparició d'una desconeguda.",
+  "author": "Paula Hawkins",
+  "category": "Misteri",
+  "publishedDate": "2015-01-01",
+  "numberOfPages": 496,
+  "isRead": false
+},
+{
+  "id": "46",
+  "title": "Fahrenheit 451",
+  "description": "Un bomber comença a qüestionar una societat on els llibres estan prohibits.",
+  "author": "Ray Bradbury",
+  "category": "Distopia",
+  "publishedDate": "1953-01-01",
+  "numberOfPages": 192,
+  "isRead": true
+},
+{
+  "id": "47",
+  "title": "Un món feliç",
+  "description": "Una societat futura controla els individus mitjançant la tecnologia i el condicionament.",
+  "author": "Aldous Huxley",
+  "category": "Distopia",
+  "publishedDate": "1932-01-01",
+  "numberOfPages": 288,
+  "isRead": false
+},
+{
+  "id": "48",
+  "title": "Rebel·lió a la granja",
+  "description": "Els animals d'una granja es rebel·len contra els humans i estableixen un nou règim.",
+  "author": "George Orwell",
+  "category": "Distopia",
+  "publishedDate": "1945-01-01",
+  "numberOfPages": 144,
+  "isRead": true
+},
+{
+  "id": "49",
+  "title": "Els jocs de la fam",
+  "description": "Una jove participa en una competició mortal organitzada per un règim autoritari.",
+  "author": "Suzanne Collins",
+  "category": "Distopia",
+  "publishedDate": "2008-01-01",
+  "numberOfPages": 400,
+  "isRead": false
+},
+{
+  "id": "50",
+  "title": "El conte de la serventa",
+  "description": "Una dona intenta sobreviure en una societat totalitària que controla la reproducció.",
+  "author": "Margaret Atwood",
+  "category": "Distopia",
+  "publishedDate": "1985-01-01",
+  "numberOfPages": 320,
+  "isRead": false
+}
+
   ],
   "$schema": "./node_modules/json-server/schema.json"
 }
